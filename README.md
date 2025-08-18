@@ -1,4 +1,4 @@
-# Football Game
+# Football Game 🏃‍➡️ ⚽ 
 
 A polished, tweakable 2D football game built with Python and pygame — designed to teach, entertain, and let you ship quick mods. Clean code, simple assets, and room to grow.
 
@@ -30,4 +30,4 @@ How to run
 
 In VS Code press F5 or run ```python main.py``` in VS Code Terminal
 
-## Kick your Goals ⚽ 
+## Kick your Goals ⚽ 🥅
