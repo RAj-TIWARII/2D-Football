@@ -1,34 +1,33 @@
-**2D Football Game**
+# Football Game
 
-This is a simple 2D Football Game built in Python using the pygame library. The game allows you to control a player on the field, dribble the ball, and score goals. It’s a fun little project to learn and practice Python game development while enjoying a football-inspired experience.
+A polished, tweakable 2D football game built with Python and pygame — designed to teach, entertain, and let you ship quick mods. Clean code, simple assets, and room to grow.
 
-**Features:**
+## Short tagline
+Fast, tweakable 2D football — play, hack, repeat.
 
-Smooth player movement using arrow keys.
+## Features
+- Top-down 2D gameplay with simple ball physics (passing, shooting, collisions).  
+- Single-player (vs basic AI) and local two-player support (same keyboard).  
+- Score tracking, match timer, pause and restart.  
+- Configurable difficulty and gameplay variables in the code for easy tuning.  
+- Minimal assets so gameplay is the star and the code is easy to extend.
 
-Ball physics for dribbling and kicking.
+## Controls (default — editable in `main.py`)
+- **Player 1:** Arrow keys to move, Right Shift / Right Ctrl to kick  
+- **Player 2:** W A S D to move, Left Shift / Left Ctrl to kick  
+- **General:** Space to start / confirm, P to pause, Esc to quit
 
-Goal detection and scoring system.
+If your build differs, open `main.py` and edit the `CONTROLS` / key bindings section at the top.
 
-Simple football-like gameplay in a 2D environment.
+## Requirements
+- Python 3.8+  
+- pygame
 
-**How to Run:**
-
-Make sure you have Python installed on your computer.
-
-**Install the required pygame library:**
-
+Install dependency:
+bash: 
 ```pip install pygame```
+How to run
 
+In VS Code press F5 or run ```python main.py``` in VS Code Terminal
 
-**Run the game file (for example):**
-
-python main.py
-
-**Notes:**
-
-This project was created purely for learning Python and game development.
-
-You are free to improve it, add more features (like goalkeepers, timers, or multiplayer), and make it your own.
-
-⚽ **Enjoy playing the game and scoring goals!** 🎮
+## Kick your Goals ⚽ 
