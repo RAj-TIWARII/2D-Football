@@ -1,9 +1,6 @@
 # Football Game 🏃‍➡️ ⚽ 
 
-A polished, tweakable 2D football game built with Python and pygame — designed to teach, entertain, and let you ship quick mods. Clean code, simple assets, and room to grow.
-
-## Short tagline
-Fast, tweakable 2D football — play, hack, repeat.
+2D football game built with Python and pygame.
 
 ## Features
 - Top-down 2D gameplay with simple ball physics (passing, shooting, collisions).  
@@ -12,7 +9,7 @@ Fast, tweakable 2D football — play, hack, repeat.
 - Configurable difficulty and gameplay variables in the code for easy tuning.  
 - Minimal assets so gameplay is the star and the code is easy to extend.
 
-## Controls (default — editable in `main.py`)
+## Controls (default editable in `main.py`)
 - **Player 1:** Arrow keys to move, Right Shift / Right Ctrl to kick  
 - **Player 2:** W A S D to move, Left Shift / Left Ctrl to kick  
 - **General:** Space to start / confirm, P to pause, Esc to quit
