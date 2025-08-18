@@ -23,7 +23,8 @@ If your build differs, open `main.py` and edit the `CONTROLS` / key bindings sec
 Install dependency:
 bash: 
 ```pip install pygame```
-How to run
+
+## How to run?
 
 In VS Code press F5 or run ```python main.py``` in VS Code Terminal
 
