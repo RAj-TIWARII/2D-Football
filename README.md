@@ -1,31 +1,36 @@
-# Football Game 🏃‍➡️ ⚽ 
+# Neon Pitch ⚽
 
-2D football game built with Python and pygame.
+A redesigned 2D penalty football challenge built with Python and Pygame.
 
-## Features
-- Top-down 2D gameplay with simple ball physics (passing, shooting, collisions).  
-- Single-player (vs basic AI) and local two-player support (same keyboard).  
-- Score tracking, match timer, pause and restart.  
-- Configurable difficulty and gameplay variables in the code for easy tuning.  
-- Minimal assets so gameplay is the star and the code is easy to extend.
-
-## Controls (default editable in `main.py`)
-- **Player 1:** Arrow keys to move, Right Shift / Right Ctrl to kick  
-- **Player 2:** W A S D to move, Left Shift / Left Ctrl to kick  
-- **General:** Space to start / confirm, P to pause, Esc to quit
-
-If your build differs, open `main.py` and edit the `CONTROLS` / key bindings section at the top.
+## What's new
+- Completely redesigned stadium-style pitch and clean match HUD
+- New aim-and-charge shooting mechanic
+- Five-shot challenge with goals, saves, and a full-time results screen
+- Goalkeeper AI that tracks shots with a reaction delay
+- Ball movement with rolling drag and shot resolution
+- Particle celebrations, main menu, and replay flow
+- Resizable game window and vector-drawn graphics (no image assets required)
 
 ## Requirements
-- Python 3.8+  
-- pygame
+- Python 3.8+
+- Pygame
 
-Install dependency:
-bash: 
-```pip install pygame```
+Install Pygame:
+```bash
+python -m pip install pygame
+```
 
-## How to run?
+## Run
+```bash
+python main.py
+```
 
-In VS Code press F5 or run ```python main.py``` in VS Code Terminal
+## Controls
+- **WASD / Arrow keys:** Move the aim
+- **Hold Space:** Charge shot power
+- **Release Space:** Shoot
+- **R:** Reset the ball before a shot
+- **Enter:** Start or replay
+- **Esc:** Return to menu / quit
 
-## Kick your Goals ⚽ 🥅
+The original image assets are no longer required; all game visuals are drawn by Pygame.
