@@ -1,36 +1,39 @@
-# Neon Pitch ⚽
+# 2D Football — Enhanced Edition ⚽
 
-A redesigned 2D penalty football challenge built with Python and Pygame.
+A redesigned top-down football scoring game built with Python and Pygame. The original gameplay is preserved: move your player around the pitch, get close to the ball, charge a kick, and beat the goalkeeper.
 
-## What's new
-- Completely redesigned stadium-style pitch and clean match HUD
-- New aim-and-charge shooting mechanic
-- Five-shot challenge with goals, saves, and a full-time results screen
-- Goalkeeper AI that tracks shots with a reaction delay
-- Ball movement with rolling drag and shot resolution
-- Particle celebrations, main menu, and replay flow
-- Resizable game window and vector-drawn graphics (no image assets required)
+## Features
+- Redesigned pitch, stadium-style HUD, player, ball, and goalkeeper artwork drawn with Pygame
+- Smooth keyboard movement with normalized diagonal speed
+- Chargeable kicks based on player facing direction
+- Ball rolling resistance, wall rebounds, player contact, and goalkeeper collision response
+- Goalkeeper tracking with reaction delay and movement limits
+- Goal and save counters with particle celebrations
+- Main menu, pause/resume, and ball reset
+- Resizable game window
+- No external image assets required
 
 ## Requirements
 - Python 3.8+
 - Pygame
 
-Install Pygame:
+Install:
 ```bash
 python -m pip install pygame
 ```
 
-## Run
+Run:
 ```bash
 python main.py
 ```
 
 ## Controls
-- **WASD / Arrow keys:** Move the aim
-- **Hold Space:** Charge shot power
-- **Release Space:** Shoot
-- **R:** Reset the ball before a shot
-- **Enter:** Start or replay
-- **Esc:** Return to menu / quit
+- **WASD / Arrow keys:** Move the player
+- **Hold Space:** Charge a kick (when close to the ball)
+- **Release Space:** Kick in the direction the player is facing
+- **R:** Reset player and ball positions
+- **P:** Pause / resume
+- **Enter:** Start from the main menu
+- **Esc:** Return to the menu, or quit from the menu
 
-The original image assets are no longer required; all game visuals are drawn by Pygame.
+The original PNG assets remain in the repository but are not required by the enhanced game.
