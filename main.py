@@ -348,7 +348,13 @@ class Game:
 
     def update(self, dt):
         self.message_time = max(0, self.message_time - dt)
-        self.scored_pause = max(0, self.scored_pause - dt)
+        goal_pause_was_active = self.scored_pause > 0
+        if goal_pause_was_active:
+            self.scored_pause = max(0.0, self.scored_pause - dt)
+            if self.scored_pause == 0:
+                self.reset_ball()
+                self.message = "READY FOR THE NEXT ATTACK"
+                self.message_time = 1.2
         if self.state == "playing":
             keys = pygame.key.get_pressed()
             field = self.field()
@@ -369,12 +375,9 @@ class Game:
                 self.ball.vx += nx * 75
                 self.ball.vy += ny * 75
 
-            self.keeper.update(dt, self.ball, self.goal())
-            self.ball.update(dt, field, self.goal(), self.keeper, self)
-
-            if self.scored_pause == 0 and self.message == "GOAL!  WHAT A FINISH!":
-                self.reset_ball()
-                self.message = "READY FOR THE NEXT ATTACK"
+            if not goal_pause_was_active:
+                self.keeper.update(dt, self.ball, self.goal())
+                self.ball.update(dt, field, self.goal(), self.keeper, self)
 
         for particle in self.particles:
             particle.update(dt)
