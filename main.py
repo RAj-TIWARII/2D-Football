@@ -314,6 +314,7 @@ class Game:
             draw_text(surface, "Press ENTER to play again  •  ESC to quit", FONT, MUTED, (w // 2, h // 2 + 65))
 
 def main():
+    global SCREEN
     game = Game()
     running = True
     while running:
